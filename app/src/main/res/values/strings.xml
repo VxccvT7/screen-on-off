@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Double Tap Screen On/Off</string>
+    <string name="accessibility_service_label">Double Tap Screen Lock</string>
+    <string name="accessibility_service_description">Allows Double Tap Screen On/Off to lock your screen when you double-tap the floating trigger.</string>
+</resources>
